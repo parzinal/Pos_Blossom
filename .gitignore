@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+/vendor/
+/node_modules/
+
+/storage/qz/*.key
+/storage/qz/*.crt
+/storage/qz/*.pem
+/storage/qz/*.pfx
+/storage/**/*.log
+
+/assets/uploads/products/*
+!/assets/uploads/products/.gitkeep
